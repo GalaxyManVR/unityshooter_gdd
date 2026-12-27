@@ -10,11 +10,11 @@ unlisted: true
 | Networking | Photon Fusion 2 on dedicated servers. Epic Online Services only later, if needed |
 | Platforms | Quest 3, Quest 3S, Steam Frame, PC VR, with cross-play |
 | Players per match | 18 first, then 60, maybe more |
-| Performance | 120 fps on Quest, about 8.3 ms per frame. Steam Frame and PC VR targets: open |
+| Performance | 120 fps on Quest, about 8.3 ms per frame. Steam Frame and PC VR: 90 minimum, 120 if possible |
 | Test headsets | Quest 3, Quest 3S, Steam Frame, Vive, Index and other PC VR headsets |
-| Server host | Open |
-| Render pipeline | Open |
-| Source control for the game | Open |
+| Servers | A local server first, then a hosting service with many regions that scales in real time. Which service: open |
+| Render pipeline | URP |
+| Source control for the game | Git with LFS, in a private GitHub repository |
 
 # First tests
 

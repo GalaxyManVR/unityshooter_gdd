@@ -40,3 +40,15 @@ unlisted: true
 | 2026-12-26 | Stylized art direction |
 | 2026-12-26 | Prototype order: plain multiplayer shooter, then heroes, then battle royale |
 | 2026-12-26 | Invite tests, then early access |
+| 2026-12-26 | Squads of 3, with one of each hero per squad |
+| 2026-12-26 | Killed teammates come back by carrying an item to a station or by buying them back |
+| 2026-12-26 | Match currency is found on the map and dropped by killed players. It is separate from XP |
+| 2026-12-26 | The play area is a circle that closes in stages |
+| 2026-12-26 | Wingsuit-style glide and parachute, usable after any high enough fall |
+| 2026-12-26 | XP comes from damage and knocks, looting and exploring, and surviving each circle |
+| 2026-12-26 | Hero play styles: Fight, Move, Support and Scout. The first 3 heroes cover the first three |
+| 2026-12-26 | First weapons: assault rifle, pistol, pump shotgun and sniper rifle |
+| 2026-12-26 | PC VR and Steam Frame: 90 fps minimum, 120 if possible |
+| 2026-12-26 | Local server first, then a scaling hosting service with many regions |
+| 2026-12-26 | URP for rendering. Git with LFS in a private GitHub repository |
+| 2026-12-26 | Simple bots for testing only. Roaming AI on the map in the real game |
