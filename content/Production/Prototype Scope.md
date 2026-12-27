@@ -4,6 +4,8 @@ Every system is planned with the designer before it is built: how it works, and 
 
 # Stages
 
+Every system, task and step is in the [[Roadmap]].
+
 | Stage | What it ends with |
 |---|---|
 | Prototype | A plain multiplayer shooter |
