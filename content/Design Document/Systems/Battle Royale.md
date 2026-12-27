@@ -4,37 +4,54 @@ unlisted: true
 
 # Battle Royale
 
-The main mode, inspired by Apex Legends. Squads drop in, loot, unlock abilities and fight until one squad is left.
+The main mode, inspired by Apex Legends. Squads drop in, loot, earn abilities and fight until one squad is left.
 
-# Decided
+# Match
 
 | Topic | Decision |
 |---|---|
 | Players | 18 in the first tests, then 60, and maybe more later |
 | Squads | 3 players, one of each hero |
-| Match length | 20 to 25 minutes with 60 players |
-| Drop-in | From the moving [[Hyperloop]]. Players jump out whenever they like and glide down |
-| Loot | Scattered across the map at the start. See [[Weapons and Loot]] |
-| Abilities | Unlocked with XP during the match. See [[Progression]] |
-| Play area | A circle that closes in stages |
-| Roaming AI | Wander around the map. See [[Roaming AI]] |
-| Not enough players | Start with fewer, and possibly combine lobbies. The matching method comes later |
-| Custom lobbies | Needed at release |
+| Length | 20 to 25 minutes with 60 players |
+| Before the match | Players warm up on the match map, as in Call of Duty Warzone |
+| Start | Squads jump from a ship or platform and glide down. See [[Movement]] |
+| Travel | The [[Hyperloop]] |
+| Loot | See [[Weapons and Loot]] |
+| Abilities | Unlocked with XP. See [[Progression]] |
+| AI | See [[Roaming AI]] |
+| Friendly fire | Off |
+| Not enough players | Start with fewer, and possibly combine lobbies. The method comes later |
+
+# The circle
+
+The play area closes in stages and reacts to the match:
+
+- It closes toward where most players are, with some randomness so nobody can predict it.
+- The fewer players are left, the smaller it gets.
 
 # Being taken down
 
-1. **Knocked:** down but still alive. Teammates can revive you.
-2. **Killed:** eliminated after being knocked. Teammates can still bring you back.
+1. **Knocked:** can crawl and ping. A teammate revives them by holding a button nearby.
+2. **Killed:** drops a tag. A teammate takes the tag to a station and pays there to bring them back.
 
-There are two ways to bring back a killed teammate:
+Returning players appear at the station. What gear they get depends on how far the match has gone.
 
-- Carry an item to a station.
-- Buy them back with match currency. See [[Weapons and Loot]].
+# The map
+
+- The first map is the main map, with many POIs. The designer plans it later.
+- The target size is the same as Contractors Showdown, reported as about 16 square kilometers for 60 players.
+- Early tests use a single POI.
+
+# Custom lobbies at release
+
+- Room code and password
+- Spectators who can join team voice
+- Rule changes
+- Match results that can be saved
 
 # To decide
 
-- What the bring-back item is, and how many stations there are
-- What buying a teammate back costs, and where it is done
-- Circle timing and damage
+- How long a knocked player lasts
+- What a bring-back costs, and how many stations there are
+- Exact rules for the circle, and its damage
 - How long an 18-player match lasts
-- Map size for 18 and for 60 players

@@ -52,3 +52,23 @@ unlisted: true
 | 2026-12-26 | Local server first, then a scaling hosting service with many regions |
 | 2026-12-26 | URP for rendering. Git with LFS in a private GitHub repository |
 | 2026-12-26 | Simple bots for testing only. Roaming AI on the map in the real game |
+| 2026-12-26 | Working name: Project Nakori |
+| 2026-12-26 | Changed: the hyperloop is an air loop players fly through, not a train |
+| 2026-12-26 | The wingsuit is also the parachute. Spread both arms to open it. High falls cause damage |
+| 2026-12-26 | Control layout set. No climbing |
+| 2026-12-26 | Bullets travel and drop. Each weapon has a set recoil pattern |
+| 2026-12-26 | Magazines can be thrown and caught by anyone. The catcher gets the ammo |
+| 2026-12-26 | 4 ammo types: Light, Medium, Heavy and Shotgun |
+| 2026-12-26 | 2 weapons, held in front and hip holsters. Dropped guns fall to the ground |
+| 2026-12-26 | 100 health plus up to 100 armor, with hands-on healing |
+| 2026-12-26 | Marked containers, small boxes and floor loot. Everything has rarity, including guns |
+| 2026-12-26 | Changed: XP unlocks abilities in a set order instead of by choice |
+| 2026-12-26 | 3 abilities per hero, including an ultimate. All heroes have the same health and speed |
+| 2026-12-26 | Changed: bringing back a teammate needs their tag and a payment at a station |
+| 2026-12-26 | The circle closes toward the crowd and shrinks as players are eliminated |
+| 2026-12-26 | Roaming AI guard good loot areas |
+| 2026-12-26 | Players warm up on the match map before the match |
+| 2026-12-26 | The first map is the main map. Early tests use one POI |
+| 2026-12-26 | Stage 1 is a shared sandbox with no score |
+| 2026-12-26 | XR Interaction Toolkit for VR hands. Full-body IK is still being researched |
+| 2026-12-26 | Every system is planned with the designer before it is built |

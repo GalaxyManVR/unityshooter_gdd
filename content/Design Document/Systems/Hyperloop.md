@@ -4,21 +4,21 @@ unlisted: true
 
 # Hyperloop
 
-A train that follows set paths across the map.
+An air loop above the map, similar to the wind tunnels in Fortnite. Players fly through it with their wingsuit open. It is not a train.
 
 # Decided
 
-- It brings every squad into the match.
-- Players can jump out at any time and glide down. See [[Movement]].
-- It keeps running all match, so squads can ride it to travel.
+- One fixed loop, in the same place every match, so the map can be designed around it.
+- Players can fly or jump in anywhere along it, all match long.
+- The air pushes players along. They can steer, move up or down with the left stick, and leave whenever they like.
+- Nobody can shoot inside, because the wingsuit is open.
 
 # To decide
 
-- How players get back on: at stations or anywhere
-- Speed, number of trains and routes
-- What happens when it leaves the play area
-- Whether players can fight on it, and what cover it has
+- Speed, and how strongly it pulls players in
+- How players on the ground get high enough to reach it
+- What happens to the parts outside the circle
 
 # Test early
 
-Riding and jumping from a fast vehicle can cause motion sickness, and a moving platform is hard to keep in sync online. Both need a test before the map is built around it.
+Fast flight can cause motion sickness. Try it with new VR players before the map is built around it.

@@ -4,15 +4,20 @@ unlisted: true
 
 # Prototype Scope
 
-Each stage has to work before the next one starts.
+Every system is planned with the designer before it is built: how it works, and how it is programmed. Each stage has to work before the next one starts.
 
-# Stage 1: plain shooter
+# Stage 1: shared sandbox
 
+Players join, shoot each other, or just mess around. There is no score.
+
+- Quick Join, and room codes for private rooms
 - Movement
-- Assault rifle, pistol, pump shotgun and sniper rifle, all with manual reloading
-- Item pickups
-- Multiplayer on a local server
-- Simple test bots that move, shoot and take up player slots
+- 4 weapons with manual reloading and catchable magazines
+- Pickups, holsters and healing items
+- Death drops your items, and you respawn after 3 seconds
+- A local server, and simple test bots
+
+The sandbox has a shooting range, a small fight area, a movement course and loot tables.
 
 # Stage 2: heroes
 
@@ -21,14 +26,14 @@ Each stage has to work before the next one starts.
 
 # Stage 3: battle royale
 
-- 18 players in squads of 3
-- The hyperloop, wingsuit and parachute
-- Loot across the map, match currency and a closing circle
-- Roaming AI
+- 18 players in squads of 3, in one POI
+- The air loop and wingsuit
+- Containers, match currency and the smart circle
 - Knocked, killed and bring-back rules
+- Roaming AI
 
 # Later
 
-- 60 players
+- The full map and 60 players
 - Skins, final characters and final art
 - Seasons, battle pass, challenges, clans and leaderboards

@@ -4,14 +4,26 @@ unlisted: true
 
 # Movement
 
-- Everyone moves with the thumbstick.
-- Heroes add their own movement abilities.
-- Everyone has a wingsuit-style glide and a parachute, which work after any high enough fall. The reference is the battle royale mode in Contractors Showdown.
-- Snap and smooth turning, and an optional vignette. See [[Player Experience]].
+# On the ground
+
+| Topic | Decision |
+|---|---|
+| Speed | Walk 4 m/s, sprint 6 m/s to start |
+| Shared moves | Sprint, jump, mantle, crouch and slide |
+| Stick direction | Player's choice: head (default) or off hand |
+| Turning | Snap or smooth, with an optional vignette |
+| Climbing | Not included |
+
+Heroes add their own movement abilities.
+
+# Wingsuit
+
+- Everyone has one. It is also the parachute.
+- Spread both arms while falling to open it. Tilt the arms to turn, and pull them in to close it.
+- It works after any high enough fall, and is used in the [[Hyperloop]].
+- High falls without it cause fall damage.
 
 # To decide
 
-- How high a fall has to be
-- How players steer, and when the wingsuit changes to the parachute
-- Whether players can shoot while gliding
-- Fall damage
+- What happens when a player leans or walks into a wall. Look at how other VR games solve it when this is built
+- How high a fall has to be, and how much damage it does

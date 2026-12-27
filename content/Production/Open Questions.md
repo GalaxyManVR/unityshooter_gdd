@@ -4,15 +4,20 @@ unlisted: true
 
 # Open Questions
 
-The biggest ones. Smaller questions are under "To decide" on each page.
+Smaller questions are under "To decide" on each page, and are answered when that system is planned.
+
+**The designer writes**
 
 - Final name of the game
-- The shared root of the story (the designer writes this, see [[World Bible]])
-- Who the first 3 heroes are (the designer writes this)
-- How each ability connects to guns, sidearms and grenades
-- Final names for XP and the match currency
-- What the roaming AI do, and what beating them gives
-- What the bring-back item is, and what a buyback costs
-- Armor, healing and rarity levels
-- Map size
+- The shared root of the story, see [[World Bible]]
+- The first 3 heroes and their abilities
+- What the roaming AI are
+- The main map
+
+**Decided through research or testing**
+
+- How full-body IK is done
+- What happens when a player leans into a wall
+- Weapon, rarity, XP and currency numbers, in the balance spreadsheet
 - Which hosting service, and what it costs
+- How many players and AI hold 120 fps on Quest

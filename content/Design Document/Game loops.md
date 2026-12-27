@@ -8,7 +8,7 @@ unlisted: true
 
 **Drop in**
 
-Jump from the [[Hyperloop]] and choose where to land.
+Jump, glide with the wingsuit and choose where to land. See [[Movement]].
 
 **Loot**
 
@@ -20,11 +20,11 @@ Take down other squads and revive teammates.
 
 **Unlock**
 
-Spend XP on hero abilities. See [[Progression]].
+Reach XP goals to unlock hero abilities. See [[Progression]].
 
 **Move**
 
-Reposition on foot or by hyperloop, then repeat until one squad is left.
+Reposition on foot or through the [[Hyperloop]], then repeat until one squad is left.
 
 # Between matches
 

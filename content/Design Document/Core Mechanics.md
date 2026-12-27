@@ -4,25 +4,33 @@ unlisted: true
 
 # Core Mechanics
 
-# Decided
+# Controls
 
-- First person in VR.
-- Thumbstick movement plus hero movement abilities. See [[Movement]].
-- Fully manual reloading, holsters and an over-the-shoulder backpack. See [[Weapons and Loot]].
-- Players unlock hero abilities during the match. See [[Progression]].
-- Left- and right-handed play, and seated play.
+The same for every hero. Left-handed players get a mirrored layout.
 
-# Using abilities
+| Input | Action |
+|---|---|
+| Left stick | Move. Click to sprint |
+| Right stick | Turn. Down to crouch or slide, up to jump |
+| Trigger | Shoot, or use the held item |
+| Grip | Grab. Hold or toggle, the player's choice |
+| Off hand, top button | Ping |
+| Off hand, bottom button | Release the magazine |
+| Main hand, top button | Grab and remove attachments |
+| Main hand, bottom button | Not decided |
+| Menu | Settings |
 
-The designer's note: "They will have different attachments whether it be on guns, sidearms, grenades etc."
+# Abilities
 
-How this works for each ability will be set in the hero template.
+Most abilities are used by physically interacting with something, not with buttons. See [[Heroes]].
+
+# Bodies
+
+- Full-body IK, for yourself and for other players. The method is still being researched.
+- Seated, left-handed and right-handed play.
 
 # To decide
 
-- What each button does, and whether it is the same for every hero
 - One-handed and two-handed weapons
-- What happens when a player leans or reaches through a wall
-- Whether players can physically duck, block or hit
-- Climbing, sliding and other movement everyone shares
-- Practice range and other modes
+- Whether players can physically block or hit
+- Other game modes

@@ -13,8 +13,14 @@ unlisted: true
 | Performance | 120 fps on Quest, about 8.3 ms per frame. Steam Frame and PC VR: 90 minimum, 120 if possible |
 | Test headsets | Quest 3, Quest 3S, Steam Frame, Vive, Index and other PC VR headsets |
 | Servers | A local server first, then a hosting service with many regions that scales in real time. Which service: open |
+| VR interaction | Unity XR Interaction Toolkit |
+| Full-body IK | Being researched |
 | Render pipeline | URP |
 | Source control for the game | Git with LFS, in a private GitHub repository |
+
+# How code is written
+
+Logic, visuals, sound and UI are kept apart. The server decides health, ammo, loot and hits. Settings can be edited in Unity. All code starts fresh, from this design and public documentation.
 
 # First tests
 

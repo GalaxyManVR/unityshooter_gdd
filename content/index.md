@@ -1,5 +1,5 @@
 ---
-title: Unity Shooter
+title: Project Nakori
 draft: false
 ---
 
@@ -11,7 +11,7 @@ A competitive hero battle royale built for VR, where skill wins the fight.
 
 ## True Concept
 
-Squads ride a hyperloop across the map and jump out wherever they choose, gliding down by wingsuit and parachute. They search for weapons, reload them by hand, and unlock their hero's abilities as they earn XP. Fights last long enough for the better player to win, not just the one who shot first. The last squad left wins. Matches start at 18 players and grow to 60.
+Squads of three jump in, spread their arms to glide, and ride an air loop across the map. They search for weapons, reload them by hand, and earn XP that unlocks their hero's abilities. Fights last long enough for the better player to win, not just the one who shot first. The last squad left wins. Matches start at 18 players and grow to 60.
 
 ## Game Core
 
