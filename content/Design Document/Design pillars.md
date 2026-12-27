@@ -1,3 +1,7 @@
+---
+unlisted: true
+---
+
 # Design pillars
 
 **Competitive first**

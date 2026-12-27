@@ -1,7 +1,16 @@
+---
+unlisted: true
+---
+
 # Open Questions
 
+The biggest ones. Smaller questions are under "To decide" on each page.
+
 - Final name of the game
-- Setting and art style
+- Art style
+- The shared root of the story (the designer writes this, see [[World Bible]])
+- Free to play or paid
+- Whether Quest and PC players share matches
 - Remaining design pillars
 - Hero categories and the first 3 heroes
 - What earns XP, and its final name

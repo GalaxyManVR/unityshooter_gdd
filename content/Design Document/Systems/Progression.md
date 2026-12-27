@@ -1,3 +1,7 @@
+---
+unlisted: true
+---
+
 # Progression
 
 "XP" is a placeholder name.

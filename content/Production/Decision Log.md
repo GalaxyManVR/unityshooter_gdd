@@ -1,3 +1,7 @@
+---
+unlisted: true
+---
+
 # Decision Log
 
 | Date | Decision |
@@ -14,3 +18,9 @@
 | 2026-12-26 | Dedicated servers from the start |
 | 2026-12-26 | One of each hero per team, with duplicates allowed in the prototype |
 | 2026-12-26 | The design document is a public Obsidian and Quartz site |
+| 2026-12-26 | Setting: near-future Earth with some science built into it |
+| 2026-12-26 | All heroes have relationships and lore tied to each other |
+| 2026-12-26 | Tone is a mix: hopeful, dark, funny and grounded |
+| 2026-12-26 | The designer writes all narrative |
+| 2026-12-26 | World bible and hero lore are published on the site |
+| 2026-12-26 | Every page except the home page is tagged as unlisted |

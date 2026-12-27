@@ -15,8 +15,20 @@ Two teams of six fight over an escort objective. Every hero has a set of abiliti
 
 ## Game Core
 
+[[Game Overview]]
 [[Design pillars]]
 [[Game loops]]
+[[Core Mechanics]]
+[[Meta Game]]
+[[Player Experience]]
+[[Onboarding]]
+
+## World
+
+[[World Bible]]
+[[Timeline]]
+[[Factions and Places]]
+[[Relationship Map]]
 
 ## Systems
 
@@ -25,6 +37,19 @@ Two teams of six fight over an escort objective. Every hero has a set of abiliti
 [[Movement]]
 [[Escort Mode]]
 
+## Art and Audio
+
+[[Art Style]]
+[[Animation]]
+[[UI and UX]]
+[[Audio and Haptics]]
+
+## Business
+
+[[Monetization]]
+[[Launch Plan]]
+[[Goals and Metrics]]
+
 ## Production
 
 [[Prototype Scope]]
@@ -32,3 +57,5 @@ Two teams of six fight over an escort objective. Every hero has a set of abiliti
 [[Risks]]
 [[Open Questions]]
 [[Decision Log]]
+
+The section list is partly based on the game design document template by Heroic Labs.

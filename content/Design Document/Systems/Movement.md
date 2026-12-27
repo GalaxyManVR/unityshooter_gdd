@@ -1,3 +1,7 @@
+---
+unlisted: true
+---
+
 # Movement
 
 - Everyone moves with the thumbstick.
