@@ -4,16 +4,28 @@ unlisted: true
 
 # Prototype Scope
 
-**In**
+Each stage has to work before the next one starts.
 
-- One escort map
-- About 3 heroes, with duplicates allowed on a team
-- XP and ability unlocks during the match
-- 6v6 on dedicated servers
+# Stage 1: plain shooter
 
-**Not in**
+- Movement
+- Guns with manual reloading
+- Item pickups
+- Multiplayer
 
-- Skins
-- Final characters and final art style
+# Stage 2: heroes
 
-The long-term level only earns cosmetics, so it has nothing to give until those exist.
+- About 3 heroes with abilities
+- XP and ability unlocks
+
+# Stage 3: battle royale
+
+- 18 players
+- The hyperloop, loot across the map and a shrinking play area
+- Knocked, killed and bring-back rules
+
+# Later
+
+- 60 players
+- Skins, final characters and final art
+- Seasons, battle pass, challenges, clans and leaderboards

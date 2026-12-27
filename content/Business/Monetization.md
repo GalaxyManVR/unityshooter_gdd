@@ -6,12 +6,13 @@ unlisted: true
 
 # Decided
 
-- Long-term level rewards are cosmetic only.
+- Free to play.
+- The game sells cosmetics.
+- There is a battle pass.
 
 # To decide
 
-- Free to play or paid?
-- What is sold, and is all of it cosmetic?
-- Are heroes free for everyone, or unlocked?
-- Currencies: how many, and how are they earned?
-- What does a new player start with?
+- Whether all heroes are free
+- Prices, and what is in the battle pass
+- Currencies: how many, and how they are earned
+- What a new player starts with

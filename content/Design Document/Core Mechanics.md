@@ -8,32 +8,21 @@ unlisted: true
 
 - First person in VR.
 - Thumbstick movement plus hero movement abilities. See [[Movement]].
+- Fully manual reloading, holsters and an over-the-shoulder backpack. See [[Weapons and Loot]].
 - Players unlock hero abilities during the match. See [[Progression]].
+- Left- and right-handed play, and seated play.
+
+# Using abilities
+
+The designer's note: "They will have different attachments whether it be on guns, sidearms, grenades etc."
+
+How this works for each ability will be set in the hero template.
 
 # To decide
 
-**Controls**
-
-- What does each button do, and is it the same for every hero?
-- Left-handed play
-- Seated play, standing play or both
-
-**Shooting**
-
-- How do players aim, reload and switch weapons?
-- One-handed or two-handed weapons
-- How long should it take to kill someone?
-
-**Abilities**
-
-- Triggered by buttons, hand gestures or both?
-- Cooldowns and ultimate abilities
-
-**Physical rules**
-
-- What happens when a player leans or reaches through a wall?
-- Can players physically duck, block or hit?
-
-**Other modes**
-
-- Practice range, casual play and custom matches
+- What each button does, and whether it is the same for every hero
+- One-handed and two-handed weapons
+- What happens when a player leans or reaches through a wall
+- Whether players can physically duck, block or hit
+- Climbing, sliding and other movement everyone shares
+- Practice range and other modes

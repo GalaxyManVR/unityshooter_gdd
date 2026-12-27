@@ -6,10 +6,14 @@ unlisted: true
 
 **Competitive first**
 
-This is what sets the game apart. Fair matches come before everything else.
+This is what sets the game apart. Fair matches come before everything else, and the game should support esports.
 
-More pillars are still open. See [[Open Questions]].
+**Skill over first shot**
+
+A long time to kill lets the better player win a fight, even when someone else shoots first. See [[Weapons and Loot]].
+
+More pillars can be added. See [[Open Questions]].
 
 # Influences
 
-Larcenauts, X8, Overwatch, Marvel Rivals and Deadlock.
+Apex Legends, Larcenauts, X8, Overwatch, Marvel Rivals and Deadlock.

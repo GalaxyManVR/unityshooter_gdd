@@ -7,17 +7,15 @@ unlisted: true
 The biggest ones. Smaller questions are under "To decide" on each page.
 
 - Final name of the game
-- Art style
 - The shared root of the story (the designer writes this, see [[World Bible]])
-- Free to play or paid
-- Whether Quest and PC players share matches
-- Remaining design pillars
+- Squad size
 - Hero categories and the first 3 heroes
+- Whether a squad can have two of the same hero
 - What earns XP, and its final name
-- Match length, scoring, checkpoints and respawns
-- How long it should take to kill someone
-- Turning and comfort options
-- Bots or smaller matches when players are short
-- Photon product and server host
+- How teammates bring back a killed player
+- How the play area shrinks
+- How players land after leaving the hyperloop
+- The first weapons
+- Server host and cost
 - Performance targets for Steam Frame and PC VR
 - Render pipeline and source control

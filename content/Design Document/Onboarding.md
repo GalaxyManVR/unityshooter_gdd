@@ -4,16 +4,14 @@ unlisted: true
 
 # Onboarding
 
+# First session
+
+1. A short tutorial.
+2. The lobby, where the player can queue for a match.
+
 # To decide
 
-**First session**
-
-- What does a player learn before their first match, and how long does it take?
-- When do they choose comfort settings?
-- Do they play against bots first?
-
-**Learning over time**
-
-- How does a player learn a new hero?
-- How is choosing ability unlocks explained?
-- Can tutorials be skipped and replayed?
+- What the tutorial covers. Likely topics: moving, manual reloading, looting, reviving and abilities
+- When players choose comfort settings
+- Whether the tutorial can be skipped and replayed
+- How players learn a new hero

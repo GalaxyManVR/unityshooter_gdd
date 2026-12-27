@@ -4,25 +4,23 @@ unlisted: true
 
 # Launch Plan
 
-# Prototype
+# Steps
 
-See [[Prototype Scope]].
+1. Build the stages in [[Prototype Scope]].
+2. Invite-only tests.
+3. Early access.
+4. Grow from 18 to 60 players.
+
+# Building an audience
+
+- Discord community
+- Short videos
+- VR creators and streamers
+- Tournaments, using custom lobbies and spectator voice
 
 # To decide
 
-**Testing**
-
-- Who plays the prototype, and how do they give feedback?
-- What has to go well before we build more?
-- Closed test, open test or early access?
-
-**Finding players**
-
-- Channels: Discord, video, streamers, VR press or events
 - When to start showing the game
-- How to get 12 players online at the same time
-
-**After launch**
-
-- How often do new heroes, maps and events arrive?
-- How are bugs, cheating and complaints handled?
+- What has to go well before early access
+- How often new heroes, maps and events arrive
+- How bugs, cheating and complaints are handled

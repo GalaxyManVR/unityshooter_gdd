@@ -35,7 +35,8 @@ What ties every hero's story together?
 
 **Why they fight**
 
-- What is the objective in [[Escort Mode]], and why do both teams want it?
+- Why does the [[Battle Royale]] happen, and why does each hero take part?
+- What is the [[Hyperloop]], and who built it?
 - Why can any mix of heroes end up on the same team?
 
 # Adding a hero

@@ -4,20 +4,28 @@ unlisted: true
 
 # Game loops
 
-# Core game loop
+# Match loop
 
-**Fight over the objective**
+**Drop in**
 
-One team escorts it while the other defends. See [[Escort Mode]].
+Jump from the [[Hyperloop]] and choose where to land.
 
-**Earn XP**
+**Loot**
 
-What gives XP is open.
+Find weapons, attachments and items. See [[Weapons and Loot]].
 
-**Unlock abilities**
+**Fight**
 
-The player picks which of their hero's abilities to unlock. See [[Progression]].
+Take down other squads and revive teammates.
+
+**Unlock**
+
+Spend XP on hero abilities. See [[Progression]].
+
+**Move**
+
+Reposition on foot or by hyperloop, then repeat until one squad is left.
 
 # Between matches
 
-A long-term level earns cosmetic rewards only.
+Earn cosmetics through the long-term level, battle pass and challenges. See [[Meta Game]].

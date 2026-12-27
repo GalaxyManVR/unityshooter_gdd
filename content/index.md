@@ -7,11 +7,11 @@ draft: false
 
 ## Elevator Pitch
 
-A competitive 6v6 first-person hero shooter built for VR.
+A competitive hero battle royale built for VR, where skill wins the fight.
 
 ## True Concept
 
-Two teams of six fight over an escort objective. Every hero has a set of abilities, and players choose which ones to unlock as they earn XP during the match. The game is for people who play Deadlock, League of Legends, Valorant, Overwatch and Marvel Rivals, and it aims to be the competitive hero FPS that VR doesn't have yet.
+Squads ride a hyperloop across the map and jump out wherever they choose. They search for weapons, reload them by hand, and unlock their hero's abilities as they earn XP. Fights last long enough for the better player to win, not just the one who shot first. The last squad left wins. Matches start at 18 players and grow to 60.
 
 ## Game Core
 
@@ -35,7 +35,9 @@ Two teams of six fight over an escort objective. Every hero has a set of abiliti
 [[Heroes]]
 [[Progression]]
 [[Movement]]
-[[Escort Mode]]
+[[Battle Royale]]
+[[Hyperloop]]
+[[Weapons and Loot]]
 
 ## Art and Audio
 

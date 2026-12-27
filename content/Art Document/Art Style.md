@@ -4,16 +4,16 @@ unlisted: true
 
 # Art Style
 
-The final style comes later.
+**Direction: stylized.** The prototype uses placeholder art.
 
 # Limits we already know
 
-- It must hold 120 fps on Quest with 12 players. See [[Technical Plan]].
+- It must hold 120 fps on Quest, first with 18 players and later with 60. See [[Technical Plan]].
 - The setting is near-future Earth. See [[World Bible]].
 
 # To decide
 
-- Reference images and main influences
-- How players tell heroes and teams apart at a glance
+- Reference images
+- How players tell heroes and squads apart at a glance
 - Lighting and shader approach
-- Triangle, material and texture limits, set after the 12 avatar test
+- Triangle, material and texture limits, set after the avatar test

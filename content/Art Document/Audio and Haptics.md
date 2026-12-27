@@ -4,11 +4,17 @@ unlisted: true
 
 # Audio and Haptics
 
+# First version
+
+- Enemy footsteps
+- Gunshots
+- A unique sound for each ability, once abilities are in
+
 # To decide
 
-- How players hear where enemies are
-- A distinct sound for each hero's strongest ability
-- Voice lines, including lines between connected heroes. See [[Relationship Map]].
-- Music, and when it changes during a match
-- Controller vibration for shooting, being hit and abilities
+- How far each sound carries
+- Hyperloop and play area warnings
+- Voice lines, written by the designer. See [[Relationship Map]].
+- Music
+- Controller vibration for shooting, reloading and being hit
 - Volume balance between voice chat, effects and music
