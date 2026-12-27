@@ -69,3 +69,5 @@
 | 2026-12-26 | XR Interaction Toolkit for VR hands. Full-body IK is still being researched |
 | 2026-12-26 | Every system is planned with the designer before it is built |
 | 2026-12-26 | Changed: pages are listed again, so the site's explorer and search work |
+| 2026-12-26 | Changed: built in 5 production stages: prototype, alpha, beta, release and live |
+| 2026-12-26 | Build order: VR player and movement, networking, guns and items, full-body IK, heroes, battle royale |
