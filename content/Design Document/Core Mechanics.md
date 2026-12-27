@@ -1,7 +1,3 @@
----
-unlisted: true
----
-
 # Core Mechanics
 
 # Controls

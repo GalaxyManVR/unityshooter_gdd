@@ -1,7 +1,3 @@
----
-unlisted: true
----
-
 # Prototype Scope
 
 Every system is planned with the designer before it is built: how it works, and how it is programmed. Each stage has to work before the next one starts.

@@ -1,7 +1,3 @@
----
-unlisted: true
----
-
 # World Bible
 
 The source of truth for the story. Every hero, map and voice line has to agree with it.

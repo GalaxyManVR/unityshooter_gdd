@@ -1,7 +1,3 @@
----
-unlisted: true
----
-
 # Goals and Metrics
 
 # What success means for the first public version

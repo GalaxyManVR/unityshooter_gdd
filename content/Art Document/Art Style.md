@@ -1,7 +1,3 @@
----
-unlisted: true
----
-
 # Art Style
 
 **Direction: stylized.** The prototype uses placeholder art.

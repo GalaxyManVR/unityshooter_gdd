@@ -1,7 +1,3 @@
----
-unlisted: true
----
-
 # Meta Game
 
 Everything that happens outside a match. All rewards are cosmetic.

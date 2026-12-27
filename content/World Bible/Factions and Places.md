@@ -1,7 +1,3 @@
----
-unlisted: true
----
-
 # Factions and Places
 
 # Factions

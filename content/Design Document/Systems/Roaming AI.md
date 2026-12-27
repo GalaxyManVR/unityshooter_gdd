@@ -1,7 +1,3 @@
----
-unlisted: true
----
-
 # Roaming AI
 
 AI that guard good loot areas during a match.

@@ -1,7 +1,3 @@
----
-unlisted: true
----
-
 # Heroes
 
 - Grouped by play style, not by strict classes: Fight, Move, Support and Scout.

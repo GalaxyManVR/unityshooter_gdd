@@ -1,7 +1,3 @@
----
-unlisted: true
----
-
 # Audio and Haptics
 
 # First version

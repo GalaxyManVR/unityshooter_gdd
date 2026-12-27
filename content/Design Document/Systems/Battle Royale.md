@@ -1,7 +1,3 @@
----
-unlisted: true
----
-
 # Battle Royale
 
 The main mode, inspired by Apex Legends. Squads drop in, loot, earn abilities and fight until one squad is left.

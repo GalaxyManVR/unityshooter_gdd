@@ -1,7 +1,3 @@
----
-unlisted: true
----
-
 # Weapons and Loot
 
 All numbers are set in `Nakori_Balance.xlsx`, in the Production folder.

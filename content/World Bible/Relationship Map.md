@@ -1,7 +1,3 @@
----
-unlisted: true
----
-
 # Relationship Map
 
 One row for each pair of connected heroes. Every hero needs at least one row.

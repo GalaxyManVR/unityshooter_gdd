@@ -1,7 +1,3 @@
----
-unlisted: true
----
-
 # UI and UX
 
 UI work comes later.

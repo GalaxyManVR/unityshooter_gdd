@@ -1,7 +1,3 @@
----
-unlisted: true
----
-
 # Feature name
 
 - **Description:** what is it, and how does it work?

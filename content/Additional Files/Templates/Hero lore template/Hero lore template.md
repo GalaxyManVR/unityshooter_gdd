@@ -1,7 +1,3 @@
----
-unlisted: true
----
-
 # Hero name
 
 # At a glance

@@ -1,7 +1,3 @@
----
-unlisted: true
----
-
 # Technical Plan
 
 | Topic | Decision |

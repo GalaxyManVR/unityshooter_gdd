@@ -1,7 +1,3 @@
----
-unlisted: true
----
-
 # Onboarding
 
 # First session

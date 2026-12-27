@@ -1,7 +1,3 @@
----
-unlisted: true
----
-
 # Game Overview
 
 | | |

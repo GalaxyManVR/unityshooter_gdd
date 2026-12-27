@@ -1,7 +1,3 @@
----
-unlisted: true
----
-
 # Open Questions
 
 Smaller questions are under "To decide" on each page, and are answered when that system is planned.

@@ -1,7 +1,3 @@
----
-unlisted: true
----
-
 # Hyperloop
 
 An air loop above the map, similar to the wind tunnels in Fortnite. Players fly through it with their wingsuit open. It is not a train.
